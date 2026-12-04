@@ -1,102 +1,7 @@
 {
-  "aggiornato_il": "2026-12-03T09:12+01:00",
+  "aggiornato_il": "2026-12-04T09:09+01:00",
   "categoria": "ingegneri",
   "webinar": [
-    {
-      "id": "elearningonweb-2026-12-03-dalle-fondazioni-al-tetto-verde-l-impermeabilizzaz",
-      "titolo": "Dalle fondazioni al tetto verde: l’impermeabilizzazione idroattiva autoriparante per interrati e coperture carrabili",
-      "organizzatore": "elearningonweb",
-      "piattaforma": "elearningonweb",
-      "data_inizio": "2026-12-03T13:45:00+01:00",
-      "data_fine": "2026-12-03T16:15:00+01:00",
-      "durata_ore": 2.5,
-      "orario_indicato": true,
-      "cfp": 2,
-      "stato_cfp": "accreditato",
-      "tipologia": "altro",
-      "validita": "nazionale",
-      "codice_cni": null,
-      "area_tematica": [
-        "strutture"
-      ],
-      "deontologico": false,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": true,
-      "link": "https://www.elearningonweb.com/it/-/draco/dalle-fondazioni-al-tetto-verde-limpermeabilizzazione-idroattiva-autoriparante-per-interrati-e-coperture-carrabili-dicembre-2026",
-      "fonte_url": "https://www.elearningonweb.com/it/-/draco/dalle-fondazioni-al-tetto-verde-limpermeabilizzazione-idroattiva-autoriparante-per-interrati-e-coperture-carrabili-dicembre-2026",
-      "verificato_il": "2026-12-03"
-    },
-    {
-      "id": "h25-2026-12-03-strategie-per-valorizzare-e-salvaguardare-il-futur",
-      "titolo": "Strategie per valorizzare e salvaguardare il futuro professionale dei progettisti italiani",
-      "organizzatore": "H25",
-      "piattaforma": "H25",
-      "data_inizio": "2026-12-03T15:00:00+01:00",
-      "data_fine": "2026-12-03T18:00:00+01:00",
-      "durata_ore": 3.0,
-      "orario_indicato": true,
-      "cfp": 3,
-      "stato_cfp": "accreditato",
-      "tipologia": "convegno",
-      "validita": "nazionale",
-      "codice_cni": null,
-      "area_tematica": [],
-      "deontologico": false,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": true,
-      "link": "https://www.h25.it/events/strategie-per-valorizzare-e-salvaguardare-il-futuro-professionale-dei-progettisti-italiani-1",
-      "fonte_url": "https://www.h25.it/events/strategie-per-valorizzare-e-salvaguardare-il-futuro-professionale-dei-progettisti-italiani-1",
-      "verificato_il": "2026-12-03"
-    },
-    {
-      "id": "anit-2026-12-03-progettazione-integrata-delle-partizioni-orizzonta",
-      "titolo": "Progettazione integrata delle partizioni orizzontali",
-      "organizzatore": "ANIT",
-      "piattaforma": "ANIT",
-      "data_inizio": "2026-12-03T15:00:00+01:00",
-      "data_fine": "2026-12-03T17:30:00+01:00",
-      "durata_ore": 2.5,
-      "orario_indicato": true,
-      "cfp": 2,
-      "stato_cfp": "accreditato",
-      "tipologia": "convegno",
-      "validita": "da_verificare",
-      "codice_cni": null,
-      "area_tematica": [
-        "energia",
-        "acustica"
-      ],
-      "deontologico": false,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": true,
-      "link": "https://www.anit.it/prodotto/convegni/efficienza-energetica-isolamento-acustico-convegni/progettazione-integrata-delle-partizioni-orizzontali_bg_so/",
-      "fonte_url": "https://www.anit.it/prodotto/convegni/efficienza-energetica-isolamento-acustico-convegni/progettazione-integrata-delle-partizioni-orizzontali_bg_so/",
-      "verificato_il": "2026-12-03"
-    },
-    {
-      "id": "elearningonweb-2026-12-03-il-sistema-radiante-integrato-progettare-comfort-e",
-      "titolo": "Il sistema radiante integrato: progettare comfort ed efficienza energetica negli edifici di nuova generazione",
-      "organizzatore": "elearningonweb",
-      "piattaforma": "elearningonweb",
-      "data_inizio": "2026-12-03T16:45:00+01:00",
-      "data_fine": "2026-12-03T19:15:00+01:00",
-      "durata_ore": 2.5,
-      "orario_indicato": true,
-      "cfp": 2,
-      "stato_cfp": "accreditato",
-      "tipologia": "altro",
-      "validita": "nazionale",
-      "codice_cni": null,
-      "area_tematica": [
-        "energia"
-      ],
-      "deontologico": false,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": true,
-      "link": "https://www.elearningonweb.com/it/-/hitec/il-sistema-radiante-integrato-progettare-comfort-ed-efficienza-energetica-negli-edifici-di-nuova-generazione-dicembre-2026",
-      "fonte_url": "https://www.elearningonweb.com/it/-/hitec/il-sistema-radiante-integrato-progettare-comfort-ed-efficienza-energetica-negli-edifici-di-nuova-generazione-dicembre-2026",
-      "verificato_il": "2026-12-03"
-    },
     {
       "id": "cni-2026-12-04-le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-re",
       "titolo": "LE MACCHINE: dalla Direttiva 2006/42/CE al Nuovo Regolamento (UE) 2023/1230",
@@ -117,7 +22,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-09-life-cycle-assessment-e-carbon-footprint-per-l-inn",
@@ -139,7 +44,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22190/-/life-cycle-assessment-e-carbon-footprint-per-linnovazione-circolare",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22190/-/life-cycle-assessment-e-carbon-footprint-per-linnovazione-circolare",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "elearningonweb-2026-12-09-green-roof-e-coperture-sostenibili-evoluzione-norm",
@@ -163,7 +68,33 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/dorken-italia/green-roof-e-coperture-sostenibili-evoluzione-normativa-benefici-prestazionali-e-strategie-progettuali-dicembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/dorken-italia/green-roof-e-coperture-sostenibili-evoluzione-normativa-benefici-prestazionali-e-strategie-progettuali-dicembre-2026",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
+    },
+    {
+      "id": "elearningonweb-2026-12-09-riqualificazione-di-poli-residenziali-sistemi-a-se",
+      "titolo": "Riqualificazione di poli residenziali: sistemi a secco Off-site e soluzioni ibride per l'efficientamento dell'involucro. Cascina Merlata R9 – Milano",
+      "organizzatore": "elearningonweb",
+      "piattaforma": "elearningonweb",
+      "data_inizio": "2026-12-09T13:45:00+01:00",
+      "data_fine": "2026-12-09T16:15:00+01:00",
+      "durata_ore": 2.5,
+      "orario_indicato": true,
+      "cfp": 2,
+      "stato_cfp": "accreditato",
+      "tipologia": "altro",
+      "validita": "nazionale",
+      "codice_cni": null,
+      "area_tematica": [
+        "strutture",
+        "sismica",
+        "acustica"
+      ],
+      "deontologico": false,
+      "accesso": "registrazione_gratuita",
+      "costo_indicato": true,
+      "link": "https://www.elearningonweb.com/it/-/mannigroup/riqualificazione-di-poli-residenziali-sistemi-a-secco-off-site-e-soluzioni-ibride-per-lefficientamento-dellinvolucro-cascina-merlata-r9-milano-dicembre-2026",
+      "fonte_url": "https://www.elearningonweb.com/it/-/mannigroup/riqualificazione-di-poli-residenziali-sistemi-a-secco-off-site-e-soluzioni-ibride-per-lefficientamento-dellinvolucro-cascina-merlata-r9-milano-dicembre-2026",
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "elearningonweb-2026-12-09-recupero-e-consolidamento-delle-strutture-tra-inno",
@@ -188,7 +119,7 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/saint-gobain/recupero-e-consolidamento-delle-strutture-tra-innovazione-sostenibilita-e-normativa-dicembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/saint-gobain/recupero-e-consolidamento-delle-strutture-tra-innovazione-sostenibilita-e-normativa-dicembre-2026",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-10-conoscere-l-ia-per-usarla-nello-studio-professiona",
@@ -212,7 +143,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22191/-/conoscere-lia-per-usarla-nello-studio-professionale-basi-e-uso-quotidiano-dellia",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22191/-/conoscere-lia-per-usarla-nello-studio-professionale-basi-e-uso-quotidiano-dellia",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "promozioneacciaio-2026-12-10-la-sostenibilit-al-centro-del-progetto-l-analisi-l",
@@ -236,11 +167,11 @@
       "costo_indicato": true,
       "link": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
       "fonte_url": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
-      "id": "fondazioneinarcassa-2026-12-10-9-giornata-nazionale-della-prevenzione-sismica-10",
-      "titolo": "9ª Giornata Nazionale della Prevenzione Sismica – 10 dicembre 2026",
+      "id": "fondazioneinarcassa-2026-12-10-nona-giornata-nazionale-della-prevenzione-sismica",
+      "titolo": "Nona Giornata Nazionale della Prevenzione Sismica – 10 dicembre 2026",
       "organizzatore": "Fondazione Inarcassa",
       "piattaforma": "Fondazione Inarcassa",
       "data_inizio": "2026-12-10T14:45:00+01:00",
@@ -262,7 +193,7 @@
       "costo_indicato": false,
       "link": "https://fondazioneinarcassa.it/it/seminari/9a-giornata-nazionale-della-prevenzione-sismica-10-dicembre-2026",
       "fonte_url": "https://fondazioneinarcassa.it/it/seminari/9a-giornata-nazionale-della-prevenzione-sismica-10-dicembre-2026",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-14-conoscere-l-ia-per-usarla-nello-studio-professiona",
@@ -288,33 +219,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22192/-/conoscere-lia-per-usarla-nello-studio-professionale-regole-deontologia-e-buone-pratiche",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22192/-/conoscere-lia-per-usarla-nello-studio-professionale-regole-deontologia-e-buone-pratiche",
-      "verificato_il": "2026-12-03"
-    },
-    {
-      "id": "elearningonweb-2026-12-14-riqualificazione-di-poli-residenziali-sistemi-a-se",
-      "titolo": "Riqualificazione di poli residenziali: sistemi a secco Off-site e soluzioni ibride per l'efficientamento dell'involucro. Cascina Merlata R9 – Milano",
-      "organizzatore": "elearningonweb",
-      "piattaforma": "elearningonweb",
-      "data_inizio": "2026-12-14T13:45:00+01:00",
-      "data_fine": "2026-12-14T16:15:00+01:00",
-      "durata_ore": 2.5,
-      "orario_indicato": true,
-      "cfp": 2,
-      "stato_cfp": "accreditato",
-      "tipologia": "altro",
-      "validita": "nazionale",
-      "codice_cni": null,
-      "area_tematica": [
-        "strutture",
-        "sismica",
-        "acustica"
-      ],
-      "deontologico": false,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": true,
-      "link": "https://www.elearningonweb.com/it/-/mannigroup/riqualificazione-di-poli-residenziali-sistemi-a-secco-off-site-e-soluzioni-ibride-per-lefficientamento-dellinvolucro-cascina-merlata-r9-milano-dicembre-2026",
-      "fonte_url": "https://www.elearningonweb.com/it/-/mannigroup/riqualificazione-di-poli-residenziali-sistemi-a-secco-off-site-e-soluzioni-ibride-per-lefficientamento-dellinvolucro-cascina-merlata-r9-milano-dicembre-2026",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-15-tecniche-di-scavo-di-gallerie-focus-su-fibre-e-cen",
@@ -339,7 +244,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22194/-/tecniche-di-scavo-di-gallerie-focus-su-fibre-e-centine",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22194/-/tecniche-di-scavo-di-gallerie-focus-su-fibre-e-centine",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "elearningonweb-2026-12-15-sistemi-di-involucro-off-site-efficienza-comfort-e",
@@ -352,7 +257,7 @@
       "orario_indicato": true,
       "cfp": 2,
       "stato_cfp": "accreditato",
-      "tipologia": "altro",
+      "tipologia": "corso",
       "validita": "nazionale",
       "codice_cni": null,
       "area_tematica": [
@@ -365,7 +270,7 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/knaufinsulation/sistemi-di-involucro-off-site-efficienza-comfort-e-sicurezza-attraverso-le-lane-minerali-dicembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/knaufinsulation/sistemi-di-involucro-off-site-efficienza-comfort-e-sicurezza-attraverso-le-lane-minerali-dicembre-2026",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "elearningonweb-2026-12-15-fse-approccio-ingegneristico-della-sicurezza-esemp",
@@ -391,7 +296,7 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/safety-fire/fse-approccio-ingegneristico-della-sicurezza-esempi-pratici-con-calcolo-manuale-senza-il-ricorso-di-software-novembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/safety-fire/fse-approccio-ingegneristico-della-sicurezza-esempi-pratici-con-calcolo-manuale-senza-il-ricorso-di-software-novembre-2026",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-16-la-pianificazione-fiscale-strategica-per-l-ingegne",
@@ -413,7 +318,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22196/-/la-pianificazione-fiscale-strategica-per-lingegnere-senior",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22196/-/la-pianificazione-fiscale-strategica-per-lingegnere-senior",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "fondazioneinarcassa-2026-12-16-il-sistema-dinamico-di-acquisizione-un-mercato-dig",
@@ -439,7 +344,7 @@
       "costo_indicato": false,
       "link": "https://fondazioneinarcassa.it/it/seminari/sistema-dinamico-di-acquisizione-un-mercato-digitale-versatile-acquisti-di-beni-servizi",
       "fonte_url": "https://fondazioneinarcassa.it/it/seminari/sistema-dinamico-di-acquisizione-un-mercato-digitale-versatile-acquisti-di-beni-servizi",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-18-la-gestione-delle-terre-e-rocce-da-scavo-quadro-vi",
@@ -463,7 +368,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22197/-/la-gestione-delle-terre-e-rocce-da-scavo-quadro-vigente-e-novita-normative",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22197/-/la-gestione-delle-terre-e-rocce-da-scavo-quadro-vigente-e-novita-normative",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     },
     {
       "id": "cni-2026-12-21-soluzioni-progettuali-per-la-realizzazione-di-impi",
@@ -487,7 +392,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22195/-/soluzioni-progettuali-per-la-realizzazione-di-impianti-elettrici-sicuri-resilienti-e-conformi-alle-normative-vigenti-nelle-gallerie-stradali-e-autostr",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22195/-/soluzioni-progettuali-per-la-realizzazione-di-impianti-elettrici-sicuri-resilienti-e-conformi-alle-normative-vigenti-nelle-gallerie-stradali-e-autostr",
-      "verificato_il": "2026-12-03"
+      "verificato_il": "2026-12-04"
     }
   ]
 }
