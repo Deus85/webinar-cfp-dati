@@ -1,55 +1,7 @@
 {
-  "aggiornato_il": "2026-12-10T04:36+01:00",
+  "aggiornato_il": "2026-12-11T16:44+01:00",
   "categoria": "ingegneri",
   "webinar": [
-    {
-      "id": "cni-2026-12-10-conoscere-l-ia-per-usarla-nello-studio-professiona",
-      "titolo": "Conoscere l’IA per usarla nello studio professionale - Basi e uso quotidiano dell’IA",
-      "organizzatore": "Consiglio Nazionale Ingegneri",
-      "piattaforma": "Consiglio Nazionale Ingegneri",
-      "data_inizio": "2026-12-10T00:00:00+01:00",
-      "data_fine": null,
-      "durata_ore": null,
-      "orario_indicato": false,
-      "cfp": 3,
-      "stato_cfp": "accreditato",
-      "tipologia": "convegno",
-      "validita": "nazionale",
-      "codice_cni": "26c76563",
-      "area_tematica": [
-        "bim_digitale"
-      ],
-      "deontologico": true,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": false,
-      "link": "https://www.cni.it/eventi/dettaglievento/22191/-/conoscere-lia-per-usarla-nello-studio-professionale-basi-e-uso-quotidiano-dellia",
-      "fonte_url": "https://www.cni.it/eventi/dettaglievento/22191/-/conoscere-lia-per-usarla-nello-studio-professionale-basi-e-uso-quotidiano-dellia",
-      "verificato_il": "2026-12-10"
-    },
-    {
-      "id": "promozioneacciaio-2026-12-10-la-sostenibilit-al-centro-del-progetto-l-analisi-l",
-      "titolo": "La sostenibilità al centro del progetto: l'analisi LCA come guida per gli edifici del futuro - 2 CFP Ing/Arch",
-      "organizzatore": "Fondazione Promozione Acciaio",
-      "piattaforma": "Fondazione Promozione Acciaio",
-      "data_inizio": "2026-12-10T00:00:00+01:00",
-      "data_fine": null,
-      "durata_ore": null,
-      "orario_indicato": false,
-      "cfp": 2,
-      "stato_cfp": "accreditato",
-      "tipologia": "convegno",
-      "validita": "nazionale",
-      "codice_cni": null,
-      "area_tematica": [
-        "strutture"
-      ],
-      "deontologico": false,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": true,
-      "link": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
-      "fonte_url": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
-      "verificato_il": "2026-12-10"
-    },
     {
       "id": "cni-2026-12-14-conoscere-l-ia-per-usarla-nello-studio-professiona",
       "titolo": "Conoscere l’IA per usarla nello studio professionale - Regole, deontologia e buone pratiche",
@@ -74,11 +26,11 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22192/-/conoscere-lia-per-usarla-nello-studio-professionale-regole-deontologia-e-buone-pratiche",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22192/-/conoscere-lia-per-usarla-nello-studio-professionale-regole-deontologia-e-buone-pratiche",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
-      "id": "elearningonweb-2026-12-14-riqualificazione-di-poli-residenziali-riqualificaz",
-      "titolo": "Riqualificazione di poli residenziali Riqualificazione di poli residenziali: sistemi a secco Off-site e soluzioni ibride per l'efficientamento dell'involucro. Cascina Merlata R9 – Milano - elearningonweb - arkitectureonweb",
+      "id": "elearningonweb-2026-12-14-riqualificazione-di-poli-residenziali-sistemi-a-se",
+      "titolo": "Riqualificazione di poli residenziali: sistemi a secco Off-site e soluzioni ibride per l'efficientamento dell'involucro. Cascina Merlata R9 – Milano",
       "organizzatore": "elearningonweb",
       "piattaforma": "elearningonweb",
       "data_inizio": "2026-12-14T13:45:00+01:00",
@@ -100,7 +52,7 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/mannigroup/riqualificazione-di-poli-residenziali-sistemi-a-secco-off-site-e-soluzioni-ibride-per-lefficientamento-dellinvolucro-cascina-merlata-r9-milano-dicembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/mannigroup/riqualificazione-di-poli-residenziali-sistemi-a-secco-off-site-e-soluzioni-ibride-per-lefficientamento-dellinvolucro-cascina-merlata-r9-milano-dicembre-2026",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
       "id": "cni-2026-12-15-tecniche-di-scavo-di-gallerie-focus-su-fibre-e-cen",
@@ -125,11 +77,11 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22194/-/tecniche-di-scavo-di-gallerie-focus-su-fibre-e-centine",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22194/-/tecniche-di-scavo-di-gallerie-focus-su-fibre-e-centine",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
-      "id": "elearningonweb-2026-12-15-sistemi-di-involucro-off-site-sistemi-di-involucro",
-      "titolo": "Sistemi di involucro off-site Sistemi di involucro off-site: efficienza, comfort e sicurezza attraverso le lane minerali - elearningonweb - arkitectureonweb",
+      "id": "elearningonweb-2026-12-15-sistemi-di-involucro-off-site-efficienza-comfort-e",
+      "titolo": "Sistemi di involucro off-site: efficienza, comfort e sicurezza attraverso le lane minerali",
       "organizzatore": "elearningonweb",
       "piattaforma": "elearningonweb",
       "data_inizio": "2026-12-15T13:45:00+01:00",
@@ -151,11 +103,11 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/knaufinsulation/sistemi-di-involucro-off-site-efficienza-comfort-e-sicurezza-attraverso-le-lane-minerali-dicembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/knaufinsulation/sistemi-di-involucro-off-site-efficienza-comfort-e-sicurezza-attraverso-le-lane-minerali-dicembre-2026",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
-      "id": "elearningonweb-2026-12-15-fse-approccio-ingegneristico-della-sicurezza-fse-a",
-      "titolo": "FSE - approccio ingegneristico della sicurezza fse - approccio ingegneristico della sicurezza. esempi pratici con calcolo manuale senza il ricorso di software - elearningonweb - arkitectureonweb",
+      "id": "elearningonweb-2026-12-15-fse-approccio-ingegneristico-della-sicurezza-esemp",
+      "titolo": "FSE - Approccio ingegneristico della Sicurezza. Esempi pratici con calcolo manuale senza il ricorso di software",
       "organizzatore": "elearningonweb",
       "piattaforma": "elearningonweb",
       "data_inizio": "2026-12-15T16:45:00+01:00",
@@ -177,7 +129,7 @@
       "costo_indicato": true,
       "link": "https://www.elearningonweb.com/it/-/safety-fire/fse-approccio-ingegneristico-della-sicurezza-esempi-pratici-con-calcolo-manuale-senza-il-ricorso-di-software-novembre-2026",
       "fonte_url": "https://www.elearningonweb.com/it/-/safety-fire/fse-approccio-ingegneristico-della-sicurezza-esempi-pratici-con-calcolo-manuale-senza-il-ricorso-di-software-novembre-2026",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
       "id": "cni-2026-12-16-la-pianificazione-fiscale-strategica-per-l-ingegne",
@@ -199,7 +151,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22196/-/la-pianificazione-fiscale-strategica-per-lingegnere-senior",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22196/-/la-pianificazione-fiscale-strategica-per-lingegnere-senior",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
       "id": "fondazioneinarcassa-2026-12-16-il-sistema-dinamico-di-acquisizione-un-mercato-dig",
@@ -225,7 +177,7 @@
       "costo_indicato": false,
       "link": "https://fondazioneinarcassa.it/it/seminari/sistema-dinamico-di-acquisizione-un-mercato-digitale-versatile-acquisti-di-beni-servizi",
       "fonte_url": "https://fondazioneinarcassa.it/it/seminari/sistema-dinamico-di-acquisizione-un-mercato-digitale-versatile-acquisti-di-beni-servizi",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
       "id": "cni-2026-12-18-la-gestione-delle-terre-e-rocce-da-scavo-quadro-vi",
@@ -249,7 +201,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22197/-/la-gestione-delle-terre-e-rocce-da-scavo-quadro-vigente-e-novita-normative",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22197/-/la-gestione-delle-terre-e-rocce-da-scavo-quadro-vigente-e-novita-normative",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
       "id": "cni-2026-12-21-soluzioni-progettuali-per-la-realizzazione-di-impi",
@@ -273,7 +225,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22195/-/soluzioni-progettuali-per-la-realizzazione-di-impianti-elettrici-sicuri-resilienti-e-conformi-alle-normative-vigenti-nelle-gallerie-stradali-e-autostr",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22195/-/soluzioni-progettuali-per-la-realizzazione-di-impianti-elettrici-sicuri-resilienti-e-conformi-alle-normative-vigenti-nelle-gallerie-stradali-e-autostr",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
     },
     {
       "id": "cni-2027-01-20-le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-re",
@@ -295,7 +247,31 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
-      "verificato_il": "2026-12-10"
+      "verificato_il": "2026-12-11"
+    },
+    {
+      "id": "promozioneacciaio-2027-02-18-la-sostenibilit-al-centro-del-progetto-l-analisi-l",
+      "titolo": "La sostenibilità al centro del progetto: l'analisi LCA come guida per gli edifici del futuro - 2 CFP Ing/Arch",
+      "organizzatore": "Fondazione Promozione Acciaio",
+      "piattaforma": "Fondazione Promozione Acciaio",
+      "data_inizio": "2027-02-18T00:00:00+01:00",
+      "data_fine": null,
+      "durata_ore": null,
+      "orario_indicato": false,
+      "cfp": 2,
+      "stato_cfp": "accreditato",
+      "tipologia": "convegno",
+      "validita": "nazionale",
+      "codice_cni": null,
+      "area_tematica": [
+        "strutture"
+      ],
+      "deontologico": false,
+      "accesso": "registrazione_gratuita",
+      "costo_indicato": true,
+      "link": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
+      "fonte_url": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
+      "verificato_il": "2026-12-11"
     }
   ]
 }
