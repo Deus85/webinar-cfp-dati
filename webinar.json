@@ -1,55 +1,7 @@
 {
-  "aggiornato_il": "2026-12-18T14:19+01:00",
+  "aggiornato_il": "2026-12-22T09:03+01:00",
   "categoria": "ingegneri",
   "webinar": [
-    {
-      "id": "cni-2026-12-18-la-gestione-delle-terre-e-rocce-da-scavo-quadro-vi",
-      "titolo": "La gestione delle terre e rocce da scavo: quadro vigente e novità normative",
-      "organizzatore": "Consiglio Nazionale Ingegneri",
-      "piattaforma": "Consiglio Nazionale Ingegneri",
-      "data_inizio": "2026-12-18T00:00:00+01:00",
-      "data_fine": null,
-      "durata_ore": null,
-      "orario_indicato": false,
-      "cfp": 3,
-      "stato_cfp": "accreditato",
-      "tipologia": "convegno",
-      "validita": "nazionale",
-      "codice_cni": "26c68547",
-      "area_tematica": [
-        "sicurezza"
-      ],
-      "deontologico": true,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": false,
-      "link": "https://www.cni.it/eventi/dettaglievento/22197/-/la-gestione-delle-terre-e-rocce-da-scavo-quadro-vigente-e-novita-normative",
-      "fonte_url": "https://www.cni.it/eventi/dettaglievento/22197/-/la-gestione-delle-terre-e-rocce-da-scavo-quadro-vigente-e-novita-normative",
-      "verificato_il": "2026-12-18"
-    },
-    {
-      "id": "cni-2026-12-21-soluzioni-progettuali-per-la-realizzazione-di-impi",
-      "titolo": "Soluzioni progettuali per la realizzazione di impianti elettrici sicuri, resilienti e conformi alle normative vigenti, nelle gallerie stradali e autostradali",
-      "organizzatore": "Consiglio Nazionale Ingegneri",
-      "piattaforma": "Consiglio Nazionale Ingegneri",
-      "data_inizio": "2026-12-21T00:00:00+01:00",
-      "data_fine": null,
-      "durata_ore": null,
-      "orario_indicato": false,
-      "cfp": 2,
-      "stato_cfp": "accreditato",
-      "tipologia": "convegno",
-      "validita": "nazionale",
-      "codice_cni": "26c77719",
-      "area_tematica": [
-        "energia"
-      ],
-      "deontologico": true,
-      "accesso": "registrazione_gratuita",
-      "costo_indicato": false,
-      "link": "https://www.cni.it/eventi/dettaglievento/22195/-/soluzioni-progettuali-per-la-realizzazione-di-impianti-elettrici-sicuri-resilienti-e-conformi-alle-normative-vigenti-nelle-gallerie-stradali-e-autostr",
-      "fonte_url": "https://www.cni.it/eventi/dettaglievento/22195/-/soluzioni-progettuali-per-la-realizzazione-di-impianti-elettrici-sicuri-resilienti-e-conformi-alle-normative-vigenti-nelle-gallerie-stradali-e-autostr",
-      "verificato_il": "2026-12-18"
-    },
     {
       "id": "cni-2027-01-11-l-intelligenza-artificiale-nell-ingegneria-civile",
       "titolo": "L’intelligenza artificiale nell’ingegneria civile",
@@ -72,7 +24,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22199/-/lintelligenza-artificiale-nellingegneria-civile",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22199/-/lintelligenza-artificiale-nellingegneria-civile",
-      "verificato_il": "2026-12-18"
+      "verificato_il": "2026-12-22"
     },
     {
       "id": "cni-2027-01-20-le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-re",
@@ -94,7 +46,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
-      "verificato_il": "2026-12-18"
+      "verificato_il": "2026-12-22"
     },
     {
       "id": "promozioneacciaio-2027-02-18-la-sostenibilit-al-centro-del-progetto-l-analisi-l",
@@ -118,7 +70,7 @@
       "costo_indicato": true,
       "link": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
       "fonte_url": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
-      "verificato_il": "2026-12-18"
+      "verificato_il": "2026-12-22"
     }
   ]
 }
