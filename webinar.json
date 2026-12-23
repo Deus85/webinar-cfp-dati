@@ -1,5 +1,5 @@
 {
-  "aggiornato_il": "2026-12-22T09:03+01:00",
+  "aggiornato_il": "2026-12-23T15:18+01:00",
   "categoria": "ingegneri",
   "webinar": [
     {
@@ -24,7 +24,55 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22199/-/lintelligenza-artificiale-nellingegneria-civile",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22199/-/lintelligenza-artificiale-nellingegneria-civile",
-      "verificato_il": "2026-12-22"
+      "verificato_il": "2026-12-23"
+    },
+    {
+      "id": "cni-2027-01-15-la-diagnosi-energetica-nelle-imprese-quadro-normat",
+      "titolo": "La diagnosi energetica nelle imprese: quadro normativo, norme tecniche e rapporto di diagnosi",
+      "organizzatore": "Consiglio Nazionale Ingegneri",
+      "piattaforma": "Consiglio Nazionale Ingegneri",
+      "data_inizio": "2027-01-15T00:00:00+01:00",
+      "data_fine": null,
+      "durata_ore": null,
+      "orario_indicato": false,
+      "cfp": 3,
+      "stato_cfp": "accreditato",
+      "tipologia": "convegno",
+      "validita": "nazionale",
+      "codice_cni": "26c87346",
+      "area_tematica": [
+        "energia"
+      ],
+      "deontologico": true,
+      "accesso": "registrazione_gratuita",
+      "costo_indicato": false,
+      "link": "https://www.cni.it/eventi/dettaglievento/22200/-/la-diagnosi-energetica-nelle-imprese-quadro-normativo-norme-tecniche-e-rapporto-di-diagnosi",
+      "fonte_url": "https://www.cni.it/eventi/dettaglievento/22200/-/la-diagnosi-energetica-nelle-imprese-quadro-normativo-norme-tecniche-e-rapporto-di-diagnosi",
+      "verificato_il": "2026-12-23"
+    },
+    {
+      "id": "cni-2027-01-18-la-diagnosi-energetica-nelle-imprese-quadro-normat",
+      "titolo": "La diagnosi energetica nelle imprese: quadro normativo, norme tecniche e rapporto di diagnosi",
+      "organizzatore": "Consiglio Nazionale Ingegneri",
+      "piattaforma": "Consiglio Nazionale Ingegneri",
+      "data_inizio": "2027-01-18T00:00:00+01:00",
+      "data_fine": null,
+      "durata_ore": null,
+      "orario_indicato": false,
+      "cfp": 3,
+      "stato_cfp": "accreditato",
+      "tipologia": "convegno",
+      "validita": "nazionale",
+      "codice_cni": "26c87346",
+      "area_tematica": [
+        "energia"
+      ],
+      "deontologico": true,
+      "accesso": "registrazione_gratuita",
+      "costo_indicato": false,
+      "link": "https://www.cni.it/eventi/dettaglievento/22201/-/la-diagnosi-energetica-nelle-imprese-quadro-normativo-norme-tecniche-e-rapporto-di-diagnosi",
+      "fonte_url": "https://www.cni.it/eventi/dettaglievento/22201/-/la-diagnosi-energetica-nelle-imprese-quadro-normativo-norme-tecniche-e-rapporto-di-diagnosi",
+      "verificato_il": "2026-12-23"
     },
     {
       "id": "cni-2027-01-20-le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-re",
@@ -46,7 +94,7 @@
       "costo_indicato": false,
       "link": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
       "fonte_url": "https://www.cni.it/eventi/dettaglievento/22184/-/le-macchine-dalla-direttiva-2006-42-ce-al-nuovo-regolamento-ue-2023-1230",
-      "verificato_il": "2026-12-22"
+      "verificato_il": "2026-12-23"
     },
     {
       "id": "promozioneacciaio-2027-02-18-la-sostenibilit-al-centro-del-progetto-l-analisi-l",
@@ -70,7 +118,7 @@
       "costo_indicato": true,
       "link": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
       "fonte_url": "https://www.promozioneacciaio.it/corsieventi/la-sostenibilita-al-centro-del-progetto-lanalisi-lca-come-guida-per-gli-edifici-del-futuro/",
-      "verificato_il": "2026-12-22"
+      "verificato_il": "2026-12-23"
     }
   ]
 }
